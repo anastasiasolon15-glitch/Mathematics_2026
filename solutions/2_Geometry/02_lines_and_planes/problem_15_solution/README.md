@@ -1,4 +1,16 @@
-# Exercise 15: Complete Classification of a Line Relative to a Plane
+# Problem 15: Complete Classification of a Line Relative to a Plane
+
+## Problem Statement
+
+Let
+
+$$
+L:p+tv,\qquad \Pi:n\cdot x=d.
+$$
+
+State the conditions distinguishing the three cases: one intersection point, parallel with no common points, and the line contained in the plane. Then illustrate each case with your own simple numerical example.
+
+## Solution
 
 Let
 
@@ -9,7 +21,7 @@ $$
 Substituting $p+tv$ into the plane gives
 
 $$
-(n\cdot v)t=n\cdot p-d.
+(n\cdot v)t=d-n\cdot p.
 $$
 
 The classifications are:

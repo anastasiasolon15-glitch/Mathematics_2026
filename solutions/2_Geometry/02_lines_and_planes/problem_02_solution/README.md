@@ -1,4 +1,16 @@
-# Exercise 2: A Line in Space
+# Problem 2: A Line in Space
+
+## Problem Statement
+
+Given
+
+$$
+L:(x,y,z)=(2,-1,3)+t(1,2,-2).
+$$
+
+State a point on the line and its direction vector, check whether $P=(4,3,-1)$ lies on $L$, and find the point corresponding to $t=-1$.
+
+## Solution
 
 The point $(2,-1,3)$ lies on the line, and a direction vector is $v=(1,2,-2)$.
 

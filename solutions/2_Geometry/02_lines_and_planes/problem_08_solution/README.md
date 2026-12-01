@@ -1,4 +1,16 @@
-# Exercise 8: Intersection Point of a Line and a Plane
+# Problem 8: Intersection Point of a Line and a Plane
+
+## Problem Statement
+
+Find the intersection point of
+
+$$
+(x,y,z)=(1,0,2)+t(1,2,-1)
+$$
+
+with the plane $x+y+z=4$. Check the result by substituting it into both descriptions.
+
+## Solution
 
 The line is
 
@@ -29,4 +41,10 @@ Check:
 
 $$
 \frac32+1+\frac32=4.
+$$
+
+The point also satisfies the line description at $t=\frac12$:
+
+$$
+(1,0,2)+\frac12(1,2,-1)=\left(\frac32,1,\frac32\right).
 $$

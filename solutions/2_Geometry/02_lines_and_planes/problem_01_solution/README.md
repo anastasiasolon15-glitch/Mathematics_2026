@@ -1,4 +1,10 @@
-# Exercise 1: Line Through Two Points
+# Problem 1: Line Through Two Points
+
+## Problem Statement
+
+Find the equation of the line through $A=(1,2)$ and $B=(4,-1)$ in parametric and general form. Identify a direction vector and an example of a normal vector. Check that both points satisfy the equation you obtain.
+
+## Solution
 
 The direction vector is
 
