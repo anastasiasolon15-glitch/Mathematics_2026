@@ -1,14 +1,14 @@
-# Problem 12: Intersection Line of Two Planes
+# Exercise 12: Intersection Line of Two Planes
 
 ## Problem Statement
 
-Find a parametric equation of the line that is the intersection of
+**Given:** The planes
 
 $$
 x+y+z=3,\qquad x-y+z=1.
 $$
 
-Find its direction vector in two ways: from the system of equations and from the cross product of the normal vectors. Compare the results.
+**Required:** Find a parametric equation of their intersection line. Determine its direction vector both by solving the system and by taking the cross product of the plane normals, then compare the results.
 
 ## Solution
 

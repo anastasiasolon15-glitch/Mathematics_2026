@@ -1,14 +1,16 @@
-# Problem 14: Contrast: Intersection and Parallelism
+# Exercise 14: Contrast: Intersection and Parallelism
 
 ## Problem Statement
 
-From the point $P=(0,0,1)$, two lines are drawn with direction vectors
+**Given:** The point $P=(0,0,1)$ and two line direction vectors
 
 $$
 v_1=(2,1,-1),\qquad v_2=(2,1,0).
 $$
 
-For each line, analyze its position relative to the plane $z=0$. For the line that intersects the plane, find the intersection point. For the other line, explain how you can recognize parallelism without solving an equation.
+Both lines pass through $P$; the plane is $z=0$.
+
+**Required:** Determine the position of each line relative to the plane. Find the intersection point for the line that intersects it, and explain how to recognize the other line's parallelism without solving an intersection equation.
 
 ## Solution
 

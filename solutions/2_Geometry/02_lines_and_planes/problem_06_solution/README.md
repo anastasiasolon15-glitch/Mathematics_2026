@@ -1,14 +1,14 @@
-# Problem 6: Angle Between Planes
+# Exercise 6: Angle Between Planes
 
 ## Problem Statement
 
-Given
+**Given:** The planes
 
 $$
 \Pi_1:x+y+z=1,\qquad \Pi_2:x-y=2.
 $$
 
-First use the normal vectors to decide whether the planes are parallel. If not, compute the angle between them and explain why the normal vectors alone are enough for this calculation.
+**Required:** Use the normal vectors to determine whether the planes are parallel. If they are not, compute the angle between them and explain why the normals suffice.
 
 ## Solution
 

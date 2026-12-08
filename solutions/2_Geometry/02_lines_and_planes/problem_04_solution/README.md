@@ -1,14 +1,14 @@
-# Problem 4: Plane Through Three Points
+# Exercise 4: Plane Through Three Points
 
 ## Problem Statement
 
-Find the equation of the plane through
+**Given:** The points
 
 $$
 A=(1,0,0),\quad B=(0,1,0),\quad C=(0,0,1).
 $$
 
-First construct two vectors lying in the plane, and then use the cross product. Check the resulting equation on all three points.
+**Required:** Construct two vectors in the plane, use their cross product to find the plane equation, and verify it at all three points.
 
 ## Solution
 

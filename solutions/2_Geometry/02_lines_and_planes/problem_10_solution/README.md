@@ -1,8 +1,10 @@
-# Problem 10: Projection of a Point onto a Plane
+# Exercise 10: Projection of a Point onto a Plane
 
 ## Problem Statement
 
-Find the orthogonal projection of $P=(2,1,3)$ onto the plane $x+y+z=3$, and then find the reflection of $P$ across this plane. Check that the midpoint of the segment joining the point and its reflection lies on the plane.
+**Given:** The point $P=(2,1,3)$ and the plane $x+y+z=3$.
+
+**Required:** Find the orthogonal projection of $P$ onto the plane and the reflection of $P$ across it. Verify that the midpoint of the point and its reflection lies on the plane.
 
 ## Solution
 

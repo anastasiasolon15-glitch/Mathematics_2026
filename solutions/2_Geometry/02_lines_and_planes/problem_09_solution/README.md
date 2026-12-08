@@ -1,8 +1,10 @@
-# Problem 9: Distances
+# Exercise 9: Distances
 
 ## Problem Statement
 
-Compute:
+**Given:** The point $P=(2,3)$, the line $3x+4y-10=0$, the point $Q=(2,-1,3)$, and the plane $2x-2y+z-4=0$.
+
+**Required:** Compute:
 
 1. the distance from $P=(2,3)$ to the line $3x+4y-10=0$,
 2. the distance from $Q=(2,-1,3)$ to the plane $2x-2y+z-4=0$.

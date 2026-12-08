@@ -1,8 +1,10 @@
-# Problem 13: Closest Point on a Plane
+# Exercise 13: Closest Point on a Plane
 
 ## Problem Statement
 
-Find the point on the plane $x+2y+2z=4$ closest to $P=(3,0,0)$. Give the distance and check that the segment joining the two points is perpendicular to the plane.
+**Given:** The plane $x+2y+2z=4$ and the point $P=(3,0,0)$.
+
+**Required:** Find the point on the plane closest to $P$, give the distance, and verify that the segment joining the two points is perpendicular to the plane.
 
 ## Solution
 

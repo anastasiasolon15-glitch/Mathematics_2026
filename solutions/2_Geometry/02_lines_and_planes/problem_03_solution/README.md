@@ -1,8 +1,10 @@
-# Problem 3: Plane Through a Point with a Given Normal Vector
+# Exercise 3: Plane Through a Point with a Given Normal Vector
 
 ## Problem Statement
 
-Find the equation of the plane through $P=(1,-2,3)$ and perpendicular to $n=(2,1,-1)$. Check the result by substituting the point $P$ and explain the role of the normal vector.
+**Given:** A point $P=(1,-2,3)$ and a normal vector $n=(2,1,-1)$.
+
+**Required:** Find the plane through $P$ with normal vector $n$, verify the equation by substituting $P$, and explain the role of the normal vector.
 
 ## Solution
 

@@ -1,14 +1,16 @@
-# Problem 8: Intersection Point of a Line and a Plane
+# Exercise 8: Intersection Point of a Line and a Plane
 
 ## Problem Statement
 
-Find the intersection point of
+**Given:** The line
 
 $$
 (x,y,z)=(1,0,2)+t(1,2,-1)
 $$
 
-with the plane $x+y+z=4$. Check the result by substituting it into both descriptions.
+and the plane $x+y+z=4$.
+
+**Required:** Find their intersection point and verify that it satisfies both the line and plane equations.
 
 ## Solution
 

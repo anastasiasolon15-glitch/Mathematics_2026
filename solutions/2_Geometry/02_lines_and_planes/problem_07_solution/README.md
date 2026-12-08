@@ -1,14 +1,14 @@
-# Problem 7: A Line Relative to a Plane
+# Exercise 7: A Line Relative to a Plane
 
 ## Problem Statement
 
-For
+**Given:** The line and plane
 
 $$
 L:(x,y,z)=(1,1,0)+t(1,-1,0),\qquad \Pi:x+y+z=2,
 $$
 
-determine whether the line intersects the plane at one point, is parallel to it, or lies in it. Explain the role of the dot product of the direction vector and the normal vector.
+**Required:** Determine whether the line intersects the plane at one point, is parallel to it, or lies in it. Explain the role of the dot product of the direction vector and plane normal.
 
 ## Solution
 
