@@ -24,6 +24,8 @@ and verify the result geometrically.
 
 ## Solution
 
+![Labeled graph of the piecewise function, with the triangle and rectangle areas shaded](graph.svg)
+
 The formula changes at $x=1$, so split the integral there:
 
 $$

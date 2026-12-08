@@ -20,6 +20,8 @@ Before calculating, predict the results from symmetry and a sketch, then carry o
 
 ## Solution
 
+![Labeled graphs of y=x and y=|x| on [-2,2], showing signed cancellation and positive area](graph.svg)
+
 The function $x$ is odd, and the interval is symmetric about zero, so its signed integral is zero:
 
 $$
