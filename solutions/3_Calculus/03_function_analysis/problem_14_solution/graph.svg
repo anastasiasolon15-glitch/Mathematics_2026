@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Graph of g(x)=x cubed over 3 plus x squared over 2 minus 2x</title>
+  <desc id="description">A cubic with derivative (x-1)(x+2), a local maximum at (-2,10/3), and a local minimum at (1,-7/6).</desc>
+  <rect width="640" height="360" fill="white"/>
+  <g stroke="#d7dce2" stroke-width="1"><path d="M80 300V40 M180 300V40 M280 300V40 M380 300V40 M480 300V40 M580 300V40 M60 70H600 M60 170H600 M60 270H600"/></g>
+  <g stroke="#344054" stroke-width="1.5"><path d="M50 270H610"/><path d="M280 320V30"/></g>
+  <path d="M75 245 C135 320 205 285 250 220 C280 175 310 55 350 70 C390 85 420 200 470 270 C510 325 550 310 590 285" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <g fill="#dc2626"><circle cx="220" cy="95" r="7"/><circle cx="400" cy="265" r="7"/></g>
+  <g fill="#344054" font-family="sans-serif" font-size="13">
+    <text x="220" y="82" text-anchor="middle" font-weight="bold">(-2,10/3)</text>
+    <text x="400" y="288" text-anchor="middle" font-weight="bold">(1,-7/6)</text>
+    <text x="610" y="284">x</text><text x="288" y="52">y</text>
+  </g>
+</svg>

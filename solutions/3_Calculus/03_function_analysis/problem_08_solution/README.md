@@ -38,3 +38,5 @@ $$
 For the sketch, use even symmetry, the two minima at $(\pm\sqrt2,-4)$, the central maximum $(0,0)$, and the inflection points above. Since $f(x)\to+\infty$ at both ends, the graph has a W shape.
 
 **Final answer:** Local minima $(\pm\sqrt2,-4)$; local maximum $(0,0)$; inflection points $\boxed{(\pm\sqrt{2/3},-20/9)}$; convex outside and concave downward between them.
+
+![Labeled sketch of the quartic with extrema and inflection points](graph.svg)

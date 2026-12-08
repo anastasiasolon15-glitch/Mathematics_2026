@@ -34,3 +34,5 @@ $$
 So the function is decreasing on each domain interval $(-\infty,2)$ and $(2,\infty)$. For the sketch, draw the left branch crossing $(-1,0)$ and approaching $y=1$ from below at $-\infty$, then falling to $-\infty$ near $2^-$. Draw the right branch rising from $+\infty$ near $2^+$ and approaching $y=1$ from above.
 
 **Final answer:** Domain $\boxed{\mathbb R\setminus\{2\}}$, zero $x=-1$, asymptotes $x=2$ and $y=1$, decreasing on both domain intervals.
+
+![Labeled graph of the rational function with asymptotes and zero](graph.svg)

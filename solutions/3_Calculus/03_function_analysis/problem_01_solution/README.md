@@ -31,3 +31,5 @@ $$
 The critical points to mark are $(0,2)$ and $(2,-2)$. The inflection point is $(1,0)$, because $f''(x)=6x-6$ changes sign at $1$.
 
 **Final answer:** Increasing on $\boxed{(-\infty,0)\text{ and }(2,\infty)}$, decreasing on $\boxed{(0,2)}$; local maximum $(0,2)$ and local minimum $(2,-2)$.
+
+![Labeled sketch of the cubic, critical points, and inflection point](graph.svg)

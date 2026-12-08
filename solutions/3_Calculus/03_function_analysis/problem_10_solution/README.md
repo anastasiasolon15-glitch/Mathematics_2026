@@ -47,3 +47,5 @@ $$
 **Sketch description:** Use odd symmetry about the origin, the horizontal asymptote $y=0$, the minimum $(-1,-1/2)$, the maximum $(1,1/2)$, and the three inflection points to draw the curve rising through the origin and approaching zero at both ends.
 
 **Final answer:** Domain $\mathbb R$, odd, zero at $0$, horizontal asymptote $y=0$, extrema $(-1,-1/2)$ and $(1,1/2)$, with convexity and inflection points as listed.
+
+![Labeled complete-function sketch with extrema and inflection points](graph.svg)

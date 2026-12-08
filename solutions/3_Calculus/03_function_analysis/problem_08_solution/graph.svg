@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Graph of f(x)=x to the fourth minus 4x squared</title>
+  <desc id="description">An even W-shaped quartic with minima at plus and minus square root of two, a maximum at the origin, and two inflection points.</desc>
+  <rect width="640" height="360" fill="white"/>
+  <g stroke="#d7dce2" stroke-width="1"><path d="M80 300V40 M180 300V40 M280 300V40 M380 300V40 M480 300V40 M580 300V40 M60 70H600 M60 170H600 M60 270H600"/></g>
+  <g stroke="#344054" stroke-width="1.5"><path d="M50 270H610"/><path d="M280 320V30"/></g>
+  <path d="M90 70 C145 45 196 170 228 252 C250 310 273 282 280 270 C287 282 310 310 332 252 C364 170 415 45 470 70" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <g fill="#dc2626"><circle cx="228" cy="252" r="7"/><circle cx="332" cy="252" r="7"/><circle cx="280" cy="270" r="7"/></g>
+  <circle cx="198" cy="170" r="6" fill="#16a34a"/><circle cx="362" cy="170" r="6" fill="#16a34a"/>
+  <g fill="#344054" font-family="sans-serif" font-size="13">
+    <text x="228" y="285" text-anchor="middle">(-sqrt2,-4)</text><text x="332" y="285" text-anchor="middle">(sqrt2,-4)</text>
+    <text x="294" y="290">(0,0)</text>
+    <text x="132" y="170" text-anchor="middle">(-sqrt(2/3),-20/9)</text>
+    <text x="395" y="170" text-anchor="middle">(sqrt(2/3),-20/9)</text>
+    <text x="610" y="284">x</text><text x="288" y="52">y</text>
+  </g>
+</svg>

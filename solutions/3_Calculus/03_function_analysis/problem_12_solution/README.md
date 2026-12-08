@@ -29,3 +29,5 @@ For $x<-2$ and $x>2$, $f'(x)=2x$; for $-2<x<2$, $f'(x)=-2x$. At $x=-2$, the left
 The zeros $(-2,0)$ and $(2,0)$ are minima, and the middle reflected arc has a local maximum $(0,4)$.
 
 **Final answer:** $f$ is piecewise as above and is not differentiable at $\boxed{x=\pm2}$ because of corners.
+
+![Labeled sketch of the absolute-value parabola with corners and extrema](graph.svg)

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Graph of f(x)=x/(x squared plus 1)</title>
+  <desc id="description">An odd bell-shaped curve with horizontal asymptote y=0, minimum (-1,-1/2), maximum (1,1/2), and three inflection points.</desc>
+  <rect width="640" height="360" fill="white"/>
+  <g stroke="#d7dce2" stroke-width="1"><path d="M80 300V40 M180 300V40 M280 300V40 M380 300V40 M480 300V40 M580 300V40 M60 70H600 M60 170H600 M60 270H600"/></g>
+  <g stroke="#344054" stroke-width="1.5"><path d="M50 270H610"/><path d="M330 320V30"/></g>
+  <path d="M60 266 C130 258 195 246 245 224 C300 200 330 270 350 200 C405 78 500 72 600 266" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <g fill="#dc2626"><circle cx="245" cy="220" r="7"/><circle cx="415" cy="220" r="7"/></g>
+  <circle cx="330" cy="270" r="6" fill="#16a34a"/>
+  <circle cx="170" cy="244" r="5" fill="#16a34a"/><circle cx="490" cy="244" r="5" fill="#16a34a"/>
+  <g fill="#344054" font-family="sans-serif" font-size="13">
+    <text x="245" y="208" text-anchor="middle" font-weight="bold">(-1,-1/2)</text>
+    <text x="415" y="208" text-anchor="middle" font-weight="bold">(1,1/2)</text>
+    <text x="330" y="292" text-anchor="middle">(0,0)</text>
+    <text x="160" y="232" text-anchor="middle">(-sqrt3,-sqrt3/4)</text>
+    <text x="500" y="232" text-anchor="middle">(sqrt3,sqrt3/4)</text>
+    <text x="610" y="284">x</text><text x="338" y="52">y</text>
+  </g>
+</svg>

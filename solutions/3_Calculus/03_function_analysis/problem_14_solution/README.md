@@ -38,3 +38,5 @@ $$
 Thus the specific graph has a local maximum $(-2,10/3)$ and local minimum $(1,-7/6)$, matching the qualitative sketch. Any two antiderivatives of the same derivative differ by a constant, so their monotonicity and extremum locations agree while their vertical positions can differ.
 
 **Final answer:** Increasing on $\boxed{(-\infty,-2)\text{ and }(1,\infty)}$, decreasing on $\boxed{(-2,1)}$; local maximum at $x=-2$, minimum at $x=1$; for $g$, the extrema are $\boxed{(-2,10/3)}$ and $\boxed{(1,-7/6)}$.
+
+![Labeled sketch of g(x) with its maximum and minimum](graph.svg)
