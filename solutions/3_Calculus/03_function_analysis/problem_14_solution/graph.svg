@@ -1,14 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
   <title id="title">Graph of g(x)=x cubed over 3 plus x squared over 2 minus 2x</title>
-  <desc id="description">A cubic with derivative (x-1)(x+2), a local maximum at (-2,10/3), and a local minimum at (1,-7/6).</desc>
+  <desc id="description">The cubic is plotted using its function values with one coordinate scale. Its local maximum at (-2,10/3) and local minimum at (1,-7/6) are marked on the curve.</desc>
   <rect width="640" height="360" fill="white"/>
-  <g stroke="#d7dce2" stroke-width="1"><path d="M80 300V40 M180 300V40 M280 300V40 M380 300V40 M480 300V40 M580 300V40 M60 70H600 M60 170H600 M60 270H600"/></g>
-  <g stroke="#344054" stroke-width="1.5"><path d="M50 270H610"/><path d="M280 320V30"/></g>
-  <path d="M75 245 C135 320 205 285 250 220 C280 175 310 55 350 70 C390 85 420 200 470 270 C510 325 550 310 590 285" fill="none" stroke="#2563eb" stroke-width="4"/>
-  <g fill="#dc2626"><circle cx="220" cy="95" r="7"/><circle cx="400" cy="265" r="7"/></g>
+  <g stroke="#d7dce2" stroke-width="1">
+    <path d="M70 50V310 M144.3 50V310 M218.6 50V310 M292.9 50V310 M367.1 50V310 M441.4 50V310 M515.7 50V310 M590 50V310"/>
+    <path d="M60 64.4H600 M60 122.2H600 M60 180H600 M60 237.8H600 M60 295.6H600"/>
+  </g>
+  <g stroke="#344054" stroke-width="1.5"><path d="M60 194.4H610"/><path d="M367.1 320V35"/></g>
+  <polyline points="70,271.5 107.1,211.3 144.3,172.8 181.4,152.3 218.6,146.3 255.7,151.1 292.9,163.1 330,178.8 367.1,194.4 404.3,206.5 441.4,211.3 478.6,205.3 515.7,184.8 552.9,146.3 590,86.1" fill="none" stroke="#2563eb" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#dc2626"><circle cx="218.6" cy="146.3" r="6"/><circle cx="441.4" cy="211.3" r="6"/></g>
   <g fill="#344054" font-family="sans-serif" font-size="13">
-    <text x="220" y="82" text-anchor="middle" font-weight="bold">(-2,10/3)</text>
-    <text x="400" y="288" text-anchor="middle" font-weight="bold">(1,-7/6)</text>
-    <text x="610" y="284">x</text><text x="288" y="52">y</text>
+    <text x="215" y="132" text-anchor="middle" font-weight="bold">(-2, 10/3)</text>
+    <text x="448" y="235" font-weight="bold">(1, -7/6)</text>
+    <text x="610" y="198">x</text><text x="375" y="48">y</text>
+    <text x="367.1" y="215" text-anchor="middle">0</text>
   </g>
 </svg>
