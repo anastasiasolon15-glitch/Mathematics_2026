@@ -39,3 +39,5 @@ $$
 For large $|x|$, the constant $-9$ is small relative to the $x^2$ term, so $y$ is approximately $\pm\frac34x$. More precisely, the difference between each branch and its corresponding asymptote tends to zero as $|x|\to\infty$.
 
 **Final answer:** The $x$-intercepts are $(\pm4,0)$ and the asymptotes are $y=\pm\frac34x$.
+
+![Labeled graph of the horizontal hyperbola and its asymptotes](graph.svg)

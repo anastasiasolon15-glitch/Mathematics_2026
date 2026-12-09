@@ -31,3 +31,5 @@ $$
 **Sketch and shape:** Draw an ellipse centered at the origin through $(\pm5,0)$ and $(0,\pm3)$. It is more stretched along the $x$-axis because the denominator under $x^2$ is larger, so the horizontal semiaxis is $5$ rather than $3$.
 
 **Final answer:** The semiaxis lengths are $5$ horizontally and $3$ vertically; the intercepts are $(\pm5,0)$ and $(0,\pm3)$.
+
+![Labeled graph of the ellipse with semiaxes 5 and 3](graph.svg)

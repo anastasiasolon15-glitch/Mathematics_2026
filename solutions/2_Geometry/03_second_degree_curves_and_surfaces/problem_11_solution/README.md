@@ -45,3 +45,5 @@ For example, at $c=0$ there is no section; at $c=\pm1$ there is a point; and at 
 **Sketches:** Draw the first surface as a connected, waisted surface with circular sections at every height. Draw the second as two separate bowl-like sheets beginning at $(0,0,\pm1)$ and widening outward.
 
 **Final answer:** The equation with right-hand side $1$ has circular sections of radius $\sqrt{1+c^2}$ for every $c$; the equation with right-hand side $-1$ has sections only for $|c|\ge1$, of radius $\sqrt{c^2-1}$ (a point at equality).
+
+![Axonometric wireframes of the one-sheet and two-sheet hyperboloids](graph.svg)

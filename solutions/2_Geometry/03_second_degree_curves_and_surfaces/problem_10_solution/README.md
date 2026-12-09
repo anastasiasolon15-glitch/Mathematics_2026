@@ -37,3 +37,5 @@ For each surface, describe the cross-sections $x=0$, $y=0$, and $z=c$, then make
 **Sketch:** The vertical sections curve upward in one direction and downward in the perpendicular direction. Draw a saddle through the origin.
 
 **Final answer:** $z=x^2+y^2$ is an upward-opening bowl with circular horizontal sections; $z=x^2-y^2$ is a saddle with hyperbolic horizontal sections (and two intersecting lines at height zero).
+
+![Axonometric wireframe sketches of the upward bowl and saddle surfaces](graph.svg)

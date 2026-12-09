@@ -41,3 +41,5 @@ The equation does not involve $z$, so the same radius-$2$ circle is repeated at 
 **Sketch:** Draw a circular cylinder of radius $2$ around the $z$-axis.
 
 **Final answer:** The first surface is a double cone with horizontal radius $|z|$; the second is a cylinder whose horizontal radius is constantly $2$.
+
+![Axonometric wireframe sketches of a double cone and a circular cylinder](graph.svg)

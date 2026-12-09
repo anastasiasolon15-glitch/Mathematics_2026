@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" viewBox="0 0 620 390" role="img" aria-labelledby="title description">
+  <title id="title">Labeled ellipse x squared over 25 plus y squared over 9</title>
+  <desc id="description">An ellipse centered at the origin with vertices at plus or minus 5 on the x-axis and plus or minus 3 on the y-axis.</desc>
+  <rect width="100%" height="100%" fill="white" />
+  <text x="310.0" y="18.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#344054">Ellipse: x^2/25 + y^2/9 = 1</text>
+  <text x="310.0" y="35.0" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="normal" fill="#64748b">center (0,0); horizontal semiaxis 5, vertical semiaxis 3</text>
+  <path d="M102.8 369.0V47.0" stroke="#d7dce2" stroke-width="1" />
+  <path d="M174.4 369.0V47.0" stroke="#d7dce2" stroke-width="1" />
+  <path d="M245.9 369.0V47.0" stroke="#d7dce2" stroke-width="1" />
+  <path d="M317.5 369.0V47.0" stroke="#d7dce2" stroke-width="1" />
+  <path d="M389.1 369.0V47.0" stroke="#d7dce2" stroke-width="1" />
+  <path d="M460.6 369.0V47.0" stroke="#d7dce2" stroke-width="1" />
+  <path d="M532.2 369.0V47.0" stroke="#d7dce2" stroke-width="1" />
+  <path d="M84.9 351.1H550.1" stroke="#d7dce2" stroke-width="1" />
+  <path d="M84.9 279.6H550.1" stroke="#d7dce2" stroke-width="1" />
+  <path d="M84.9 208.0H550.1" stroke="#d7dce2" stroke-width="1" />
+  <path d="M84.9 136.4H550.1" stroke="#d7dce2" stroke-width="1" />
+  <path d="M84.9 64.9H550.1" stroke="#d7dce2" stroke-width="1" />
+  <path d="M84.9 208.0H550.1" stroke="#344054" stroke-width="1.5" />
+  <path d="M317.5 369.0V47.0" stroke="#344054" stroke-width="1.5" />
+  <polyline points="496.4,208.0 496.0,201.2 494.9,194.4 493.2,187.7 490.7,181.0 487.5,174.5 483.6,168.1 479.0,161.9 473.8,155.8 468.0,150.0 461.6,144.4 454.5,139.0 447.0,133.9 438.9,129.2 430.3,124.7 421.3,120.6 411.8,116.8 402.0,113.4 391.8,110.4 381.3,107.7 370.6,105.5 359.7,103.7 348.6,102.3 337.3,101.3 326.0,100.8 314.7,100.7 303.3,101.0 292.0,101.8 280.9,102.9 269.8,104.5 259.0,106.6 248.4,109.0 238.1,111.8 228.1,115.0 218.4,118.6 209.2,122.6 200.4,126.9 192.0,131.5 184.2,136.4 176.9,141.7 170.2,147.1 164.0,152.9 158.5,158.8 153.6,165.0 149.4,171.3 145.9,177.8 143.0,184.4 140.9,191.0 139.4,197.8 138.7,204.6 138.7,211.4 139.4,218.2 140.9,225.0 143.0,231.6 145.9,238.2 149.4,244.7 153.6,251.0 158.5,257.2 164.0,263.1 170.2,268.9 176.9,274.3 184.2,279.6 192.0,284.5 200.4,289.1 209.2,293.4 218.4,297.4 228.1,301.0 238.1,304.2 248.4,307.0 259.0,309.4 269.8,311.5 280.9,313.1 292.0,314.2 303.3,315.0 314.7,315.3 326.0,315.2 337.3,314.7 348.6,313.7 359.7,312.3 370.6,310.5 381.3,308.3 391.8,305.6 402.0,302.6 411.8,299.2 421.3,295.4 430.3,291.3 438.9,286.8 447.0,282.1 454.5,277.0 461.6,271.6 468.0,266.0 473.8,260.2 479.0,254.1 483.6,247.9 487.5,241.5 490.7,235.0 493.2,228.3 494.9,221.6 496.0,214.8 496.4,208.0" fill="none" stroke="#2563eb" stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" />
+  <circle cx="496.4" cy="208.0" r="3.5" fill="#dc2626" />
+  <text x="502.4" y="202.0" text-anchor="start" font-family="sans-serif" font-size="10" font-weight="normal" fill="#dc2626">(5,0)</text>
+  <circle cx="138.6" cy="208.0" r="3.5" fill="#dc2626" />
+  <text x="132.6" y="202.0" text-anchor="end" font-family="sans-serif" font-size="10" font-weight="normal" fill="#dc2626">(-5,0)</text>
+  <circle cx="317.5" cy="100.7" r="3.5" fill="#dc2626" />
+  <text x="323.5" y="95.7" text-anchor="start" font-family="sans-serif" font-size="10" font-weight="normal" fill="#dc2626">(0,3)</text>
+  <circle cx="317.5" cy="315.3" r="3.5" fill="#dc2626" />
+  <text x="323.5" y="329.3" text-anchor="start" font-family="sans-serif" font-size="10" font-weight="normal" fill="#dc2626">(0,-3)</text>
+  <text x="602.0" y="203.0" text-anchor="end" font-family="sans-serif" font-size="11" font-weight="normal" fill="#344054">x</text>
+  <text x="322.5" y="57.0" text-anchor="start" font-family="sans-serif" font-size="11" font-weight="normal" fill="#344054">y</text>
+</svg>

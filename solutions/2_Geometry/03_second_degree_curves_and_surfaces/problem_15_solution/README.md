@@ -79,3 +79,5 @@ These sections identify the surface as an elliptic double cone with vertex at th
 **Sketch:** Draw two nappes meeting at the origin; horizontal sections are ellipses, twice as wide in $y$ as in $x$, and the vertical sections are the line pairs just found.
 
 **Final answers:** The first equation is the ellipse $\frac{(x-1)^2}{9}+\frac{(y+2)^2}{4}=1$, centered at $(1,-2)$ with semiaxes $3$ and $2$. The second equation describes an elliptic double cone, with horizontal section semiaxes $|c|/2$ and $|c|$ at $z=c$.
+
+![Labeled sketch of the translated ellipse and axonometric wireframe of the elliptic double cone](graph.svg)

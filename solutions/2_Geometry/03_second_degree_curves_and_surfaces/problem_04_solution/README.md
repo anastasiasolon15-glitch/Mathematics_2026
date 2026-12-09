@@ -27,3 +27,5 @@ Thus $(3,6)$ and $(3,-6)$ lie on the parabola; substitution gives $6^2=12(3)$ an
 **Sketch:** Mark the vertex and these two symmetric points, then draw a right-opening curve symmetric about the $x$-axis.
 
 **Final answer:** Vertex $(0,0)$; axis $y=0$; opens right; the requested points are $(3,\pm6)$.
+
+![Labeled graph of the right-opening parabola with vertex and points at x=3](graph.svg)

@@ -55,3 +55,5 @@ The difference of positive squared terms equaling $1$ identifies a hyperbola; th
 **Sketch:** Draw two branches opening left and right from $(\pm3,0)$ and approaching the asymptotes.
 
 **Final answers:** The curves, in order, are a radius-$3$ circle, a horizontal ellipse with semiaxes $4$ and $3$, a right-opening parabola with $p=2$, and a horizontal hyperbola with $a=3$, $b=2$ and asymptotes $y=\pm\frac23x$.
+
+![Four labeled coordinate plots showing the circle, ellipse, parabola, and hyperbola](graph.svg)
