@@ -49,6 +49,8 @@ the objective is strictly concave down and this critical point is its unique max
 
 The graph is a downward-opening parabola on $(0,50)$, with limiting zeros at $x=0$ and $x=50$ and vertex $(25,750)$. Numerical checks near the vertex agree:
 
+![Graph of the area objective on 0 < x < 50, with open endpoint limits and maximum at (25,750)](graph.svg)
+
 | Depth $x$ (m) | Length $y=60-\frac65x$ (m) | Area $A(x)$ ($\mathrm{m}^2$) |
 |---:|---:|---:|
 | 24 | 31.2 | 748.8 |

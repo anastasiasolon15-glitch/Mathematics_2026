@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">Area objective for the museum room</title>
+  <desc id="description">The graph of A of x equals 60x minus 1.2x squared on the physical domain zero less than x less than 50. Open circles show the excluded endpoint limits, and the maximum is marked at (25,750).</desc>
+  <rect width="640" height="400" fill="white"/>
+  <text x="320" y="28" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#344054">Room area A(x) = 60x - 6x^2/5</text>
+  <g stroke="#d7dce2" stroke-width="1">
+    <path d="M80 70V330 M180 70V330 M280 70V330 M380 70V330 M480 70V330 M580 70V330"/>
+    <path d="M80 330H580 M80 281.3H580 M80 232.5H580 M80 183.8H580 M80 135H580 M80 86.3H580"/>
+  </g>
+  <g stroke="#344054" stroke-width="1.5">
+    <path d="M80 65V330H590"/>
+  </g>
+  <path d="M80 330 Q330 -157.5 580 330" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="80" cy="330" r="6" fill="white" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="580" cy="330" r="6" fill="white" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="330" cy="86.25" r="7" fill="#dc2626"/>
+  <g fill="#344054" font-family="sans-serif" font-size="13">
+    <text x="340" y="75" font-weight="bold">(25, 750), maximum</text>
+    <text x="88" y="317" text-anchor="start">open endpoint</text>
+    <text x="572" y="317" text-anchor="end">open endpoint</text>
+    <text x="80" y="351" text-anchor="middle">0</text>
+    <text x="180" y="351" text-anchor="middle">10</text>
+    <text x="280" y="351" text-anchor="middle">20</text>
+    <text x="380" y="351" text-anchor="middle">30</text>
+    <text x="480" y="351" text-anchor="middle">40</text>
+    <text x="580" y="351" text-anchor="middle">50</text>
+    <text x="68" y="335" text-anchor="end">0</text>
+    <text x="68" y="286" text-anchor="end">150</text>
+    <text x="68" y="237" text-anchor="end">300</text>
+    <text x="68" y="188" text-anchor="end">450</text>
+    <text x="68" y="139" text-anchor="end">600</text>
+    <text x="68" y="90" text-anchor="end">750</text>
+    <text x="598" y="335">x (m)</text>
+    <text x="90" y="62">A(x) (m^2)</text>
+    <text x="320" y="385" text-anchor="middle" font-weight="bold">Physical domain: 0 &lt; x &lt; 50 m</text>
+  </g>
+</svg>
